@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# LSEG licensed market data - do not commit
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+data/
+
+# Local credentials
+.env.*
+!.env.example
+secrets/
